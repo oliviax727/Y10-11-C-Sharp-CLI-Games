@@ -1,0 +1,11 @@
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/bin/Debug/netcoreapp2.2/cstictactoe.deps.json
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/bin/Debug/netcoreapp2.2/cstictactoe.runtimeconfig.json
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/bin/Debug/netcoreapp2.2/cstictactoe.runtimeconfig.dev.json
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/bin/Debug/netcoreapp2.2/cstictactoe.dll
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/bin/Debug/netcoreapp2.2/cstictactoe.pdb
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/obj/Debug/netcoreapp2.2/cstictactoe.csprojAssemblyReference.cache
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/obj/Debug/netcoreapp2.2/cstictactoe.csproj.CoreCompileInputs.cache
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/obj/Debug/netcoreapp2.2/cstictactoe.AssemblyInfoInputs.cache
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/obj/Debug/netcoreapp2.2/cstictactoe.AssemblyInfo.cs
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/obj/Debug/netcoreapp2.2/cstictactoe.dll
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cstictactoe/obj/Debug/netcoreapp2.2/cstictactoe.pdb

@@ -1,0 +1,11 @@
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/bin/Debug/netcoreapp2.2/cshangman.deps.json
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/bin/Debug/netcoreapp2.2/cshangman.runtimeconfig.json
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/bin/Debug/netcoreapp2.2/cshangman.runtimeconfig.dev.json
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/bin/Debug/netcoreapp2.2/cshangman.dll
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/bin/Debug/netcoreapp2.2/cshangman.pdb
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/obj/Debug/netcoreapp2.2/cshangman.csprojAssemblyReference.cache
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/obj/Debug/netcoreapp2.2/cshangman.csproj.CoreCompileInputs.cache
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/obj/Debug/netcoreapp2.2/cshangman.AssemblyInfoInputs.cache
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/obj/Debug/netcoreapp2.2/cshangman.AssemblyInfo.cs
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/obj/Debug/netcoreapp2.2/cshangman.dll
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/cshangman/obj/Debug/netcoreapp2.2/cshangman.pdb

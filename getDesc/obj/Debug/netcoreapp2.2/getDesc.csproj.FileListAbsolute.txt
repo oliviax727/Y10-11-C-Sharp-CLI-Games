@@ -1,0 +1,11 @@
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/bin/Debug/netcoreapp2.2/getDesc.deps.json
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/bin/Debug/netcoreapp2.2/getDesc.runtimeconfig.json
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/bin/Debug/netcoreapp2.2/getDesc.runtimeconfig.dev.json
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/bin/Debug/netcoreapp2.2/getDesc.dll
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/bin/Debug/netcoreapp2.2/getDesc.pdb
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/obj/Debug/netcoreapp2.2/getDesc.csprojAssemblyReference.cache
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/obj/Debug/netcoreapp2.2/getDesc.csproj.CoreCompileInputs.cache
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/obj/Debug/netcoreapp2.2/getDesc.AssemblyInfoInputs.cache
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/obj/Debug/netcoreapp2.2/getDesc.AssemblyInfo.cs
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/obj/Debug/netcoreapp2.2/getDesc.dll
+/Users/olivermaxwellwalters/Desktop/Fun/html/csYr11/getDesc/obj/Debug/netcoreapp2.2/getDesc.pdb
